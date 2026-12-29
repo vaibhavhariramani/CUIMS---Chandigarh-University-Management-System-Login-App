@@ -1,64 +1,47 @@
-# CUIMS---Chandigarh-University-Management-System-Login-App
-Android App for Chandigarh University Management System Login using Web View and backpressed 
-This is a College students' login portal android app. Students can login using login id and password given by college, can update their profile including password, view their attendance and marks and asignment.
+# CUims for Mobile (Unofficial)
 
-[<img width="150" align='center' src="https://archive.org/download/download-button-png/download-button-png.png">](https://github.com/vaibhavhariaramani/CUIMS---Chandigarh-University-Management-System-Login-App/raw/master/CuimsByVaibhavHariramani.apk)
+An attendance and timetable helper for students. It is an independent project and is not affiliated with or endorsed by Chandigarh University.
 
+## Features
 
-<img width="200" src="https://github.com/vaibhavhariaramani/CUIMS---Chandigarh-University-Management-System-Login-App/blob/master/cuima_Images/splash.png"> <img width="230"  src="https://github.com/vaibhavhariaramani/CUIMS---Chandigarh-University-Management-System-Login-App/blob/master/cuima_Images/login.png">  <img width="200" src="https://github.com/vaibhavhariaramani/CUIMS---Chandigarh-University-Management-System-Login-App/blob/master/cuima_Images/home.png"> <img width="220" src="https://github.com/vaibhavhariaramani/CUIMS---Chandigarh-University-Management-System-Login-App/blob/master/cuima_Images/menu.png">
+- Track attendance for each subject
+- See how many classes you can miss, or must attend, to stay on your target
+- Weekly timetable
+- A shortcut that opens the official student portal in the browser. The app never sees or asks for a student login
 
+## Screenshots
 
-=========================================================================================================================================================
-# Resources 
+<img src="docs/screenshots/attendance.png" width="220" alt="Attendance"> <img src="docs/screenshots/timetable.png" width="220" alt="Timetable"> <img src="docs/screenshots/portal.png" width="220" alt="Portal shortcut">
 
-To learn more about these Resources you can Refer to some of these articles written by Me:-
+## Built with
 
-- [Medium](https://medium.com/geeky-bawa)
-- [geeky Traveller](https://sites.google.com/view/geeky-traveller/)
-- [Blogs](https://github.com/vaibhavhariaramani/blogs)
-- [Youtube](https://www.youtube.com/channel/UCy7amUpLnsRLEMIaJGGBYog)[![Youtube Badge](https://img.shields.io/badge/-Geeky_Bawa-1ca0f1?style=flat-circle&labelColor=d54b3d&logo=youtube&logoColor=white&link=https://www.youtube.com/channel/UCy7amUpLnsRLEMIaJGGBYog)](https://www.youtube.com/channel/UCy7amUpLnsRLEMIaJGGBYog)
+Flutter 3.47, Dart 3. Android 7.0 (API 24) or newer, targeting Android 16 (API 36).
 
-### Don't forget to tag us
+## Run it
 
-if you use this repo in  your project don't forget to mention us as Contributer in it . And Don't forget to tag us [Linkedin](https://www.linkedin.com/in/vaibhav-hariramani-087488186/),[ instagram](https://www.instagram.com/geeky_baba_/?hl=en),[ facebook](https://www.facebook.com/jayesh.hariramani.3) ,[ twitter](https://www.linkedin.com/in/vaibhav-hariramani-087488186/), [ Github](https://github.com/vaibhavhariaramani) 
+```sh
+flutter pub get
+flutter run
+```
 
-============================================================================
-# Made with ❤️by Vaibhav Hariramani
-#### About me
+Run the checks with `flutter analyze` and `flutter test`.
 
-I’ve always been the kind of developer who learns by building.
-What started with IoT, Android, machine learning, and computer vision gradually turned into a career around cloud infrastructure, DevOps, SRE, distributed systems, and AI.
-Today I spend most of my time designing and automating cloud systems, working with Kubernetes, Terraform, AWS, Azure, CI/CD, observability, and Python — but I still make time for the kind of projects that started everything: building random ideas just to see if I can.
-I’ve worked at Jaguar Land Rover, Avaya, 42Gears, and OneWorld, and completed my MSc in Computer Science at University College Dublin.
-Some repositories here are polished projects. Others are experiments, old ideas, or things I built simply because I was curious.
-That’s probably the best description of me as a developer: curious enough to build it, and stubborn enough to figure out how it works.
+## Release build
 
-[My PortFolio](https://vaibhavhariaramani.github.io/)
-You can find me at:-
-[Linkedin](https://www.linkedin.com/in/vaibhav-hariramani-087488186/) or [Github](https://github.com/vaibhavhariaramani) .
+Create `android/key.properties` (it is git-ignored) with `storeFile`, `storePassword`, `keyAlias` and `keyPassword` for your upload key, then run:
 
-Email: [vaibhav.hariramani01@gmail.com](mailto:vaibhav.hariramani01@gmail.com)
+```sh
+flutter build appbundle --release
+```
 
+## Older version
 
-# Download [THE VAIBHAV HARIRAMANI APP](https://github.com/vaibhavhariaramani/The-Vaibhav-Hariramani-App/raw/master/vaibhav%20hariramani%20app.apk)
+The earlier version showed the student portal inside the app. It is in the git history and was replaced so that logins happen only in the browser.
 
-# [<img src="https://github.com/vaibhavhariaramani/vaibhavhariaramani/blob/master/icon/gh-bannner-light.png">](https://github.com/vaibhavhariaramani/The-Vaibhav-Hariramani-App/raw/master/vaibhav%20hariramani%20app.apk) 
-<p align='center'>
-<a href="https://www.linkedin.com/in/vaibhav-hariramani-087488186/"><img height="30" src="https://github.com/vaibhavhariaramani/vaibhavhariaramani/blob/master/icon/linkedin.png"></a>&nbsp;&nbsp;
-<a href="https://twitter.com/vaibhavhariram2"><img height="30" src="https://github.com/vaibhavhariaramani/vaibhavhariaramani/blob/master/icon/twitter.png"></a>&nbsp;&nbsp;
-<a href="https://www.instagram.com/vaibhav.hariramani/?hl=en"><img height="30" src="https://github.com/vaibhavhariaramani/vaibhavhariaramani/blob/master/icon/instagram.jpg"></a>&nbsp;&nbsp;
-<a href="https://www.buymeacoffee.com/vaibhavJii"><img height="30" src="https://github.com/vaibhavhariaramani/vaibhavhariaramani/blob/master/icon/by-me-a-coffee.png"></a>
-<a href="https://wa.me/+917790991077"><img height="30" src="https://github.com/vaibhavhariaramani/vaibhavhariaramani/blob/master/icon/whatsapp.png"></a>&nbsp;&nbsp;
-<a href="mailto:vaibhav.hariramani01@gmail.com"><img height="30" src="https://github.com/vaibhavhariaramani/vaibhavhariaramani/blob/master/icon/email.png"></a>&nbsp;&nbsp;
-</p>
+## Privacy
 
+See [PRIVACY.md](PRIVACY.md).
 
-[<img width="150" align='center' src="https://archive.org/download/download-button-png/download-button-png.png">The Vaibhav Hariramani App (Latest Version) ](https://github.com/vaibhavhariaramani/The-Vaibhav-Hariramani-App/raw/master/vaibhav%20hariramani%20app.apk)
+## Author
 
-Download [THE VAIBHAV HARIRAMANI APP](https://github.com/vaibhavhariaramani/The-Vaibhav-Hariramani-App/raw/master/vaibhav%20hariramani%20app.apk) consist of Tutorials,Projects,Blogs and Vlogs of our Site developed Using Android Studio with Web View try installing it in your android device.
-
-Happy coding ❤️ .
-
-### Follow me
-  
-[![Linkedin Badge](https://img.shields.io/badge/-VaibhavHariramani-blue?style=flat-circle&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/vaibhav-hariramani-087488186/)](https://www.linkedin.com/in/vaibhav-hariramani-087488186/) [![Instagram Badge](https://img.shields.io/badge/-VaibhavHariramani-e02c73?style=flat-circle&labelColor=e02c73&logo=Instagram&logoColor=white&link=https://www.instagram.com/vaibhav.hariramani/?hl=en)](https://www.instagram.com/vaibhav.hariramani/?hl=en) [![Twitter Badge](https://img.shields.io/badge/-VaibhavHariramani-1ca0f1?style=flat-circle&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/vaibhavhariram2)](https://twitter.com/vaibhavhariram2) [![GitHub Badge](https://img.shields.io/badge/-@Vaibhavhariaramani-24292e?style=flat-circle&labelColor=24292e&logo=github&logoColor=white&link=https://github.com/vaibhavhariaramani)](https://github.com/vaibhavhariaramani) [![Gmail Badge](https://img.shields.io/badge/-VaibhavHariramani-d54b3d?style=flat-circle&labelColor=d54b3d&logo=gmail&logoColor=white&link=mailto:vaibhav.hariramani01@gmail.com)](mailto:vaibhav.hariramani01@gmail.com) [![Medium Badge](https://img.shields.io/badge/-VaibhavHariramani-d54b3d?style=flat-circle&labelColor=d54b3d&logo=medium&logoColor=white&link=https://medium.com/geeky-bawa)](https://medium.com/geeky-bawa) 
+Made by Vaibhav Hariramani. [Portfolio](https://vaibhavhariramani.github.io/) · [LinkedIn](https://www.linkedin.com/in/vaibhav-hariramani-087488186/) · [GitHub](https://github.com/vaibhavhariramani)
